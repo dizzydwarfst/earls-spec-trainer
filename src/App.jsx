@@ -130,85 +130,6 @@ const STATIONS = {
       tips: "Tortellini: 1m30s in boiling water. Drain MAX 15 sec (keep wet). DO NOT REDUCE SAUCE."
     },
     {
-      name: "Side: Asparagus",
-      bill: "2-5 min",
-      plate: "small round plate (warm)",
-      ingredients: [
-        { amt: "4 oz", item: "Asparagus Portion (blanched)" },
-        { amt: "½ T", item: "Butter" },
-        { amt: "1 T", item: "Water" },
-        { amt: "⅛ t", item: "Fine Salt" },
-        { amt: "⅛ t", item: "Black Pepper" },
-      ],
-      tips: "Medium heat, lid on, 2 min. NO browning/searing."
-    },
-    {
-      name: "Side: Broccolini",
-      bill: "5 min",
-      plate: "share plate (warm)",
-      ingredients: [
-        { amt: "1 t", item: "Vegetable Oil (panfry only)" },
-        { amt: "3.5 oz", item: "Blanched & Seasoned Broccolini" },
-        { amt: "½ t", item: "Fresh Squeezed Lemon Juice" },
-        { amt: "1 t", item: "Parmesan Cheese (microplaned)" },
-      ],
-      tips: "Sear 1.5 min per side. Lightly caramelized, avoid over browning."
-    },
-    {
-      name: "Side: Green Beans",
-      bill: "3-4 min",
-      plate: "small round plate (warm)",
-      ingredients: [
-        { amt: "1 T", item: "Butter" },
-        { amt: "1 T", item: "Water" },
-        { amt: "5 oz", item: "Blanched Green Beans" },
-        { amt: "Light", item: "Fine Salt" },
-        { amt: "Light", item: "Black Pepper" },
-      ],
-      tips: "Medium heat, lid on. Vibrant green, NO caramelization."
-    },
-    {
-      name: "Side: Gravy",
-      bill: "2 min",
-      plate: "oc, share plate",
-      ingredients: [
-        { amt: "2 fl oz", item: "Gravy" },
-      ],
-      tips: "Simmer & immediately remove. No reduction. Microwave: 45 sec."
-    },
-    {
-      name: "Side: Baby Mushrooms",
-      bill: "4 min",
-      plate: "small round plate (warm)",
-      ingredients: [
-        { amt: "5 oz", item: "Button Mushrooms" },
-        { amt: "1 T", item: "Butter" },
-        { amt: "Light", item: "Coarse Salt" },
-        { amt: "Light", item: "Black Pepper" },
-        { amt: "½ t", item: "Parsley (¼\" chopped)" },
-      ],
-      tips: "400°F griddle, lid on, 4 min. Just golden — maintain moisture & volume."
-    },
-    {
-      name: "Side: Sautéed Onions",
-      bill: "4 min",
-      plate: "n/a",
-      ingredients: [
-        { amt: "2 slices", item: "Red Onion (⅛\" sliced)" },
-        { amt: "1 t", item: "Butter" },
-      ],
-      tips: "Golden brown ~3 min. Ring out over protein."
-    },
-    {
-      name: "Side: Peppercorn Sauce",
-      bill: "2 min",
-      plate: "oc, share plate",
-      ingredients: [
-        { amt: "2 fl oz", item: "Peppercorn Sauce" },
-      ],
-      tips: "Simmer & immediately remove. No reduction."
-    },
-    {
       name: "Sautéed Salad Prawns",
       bill: "3 min",
       plate: "small round plate (warm)",
@@ -230,18 +151,6 @@ const STATIONS = {
       tips: "Medium-low heat, lid on, 2 min. Bright orange, plump, juicy."
     },
     {
-      name: "Sautéed Steak Prawns",
-      bill: "3 min",
-      plate: "small round plate (warm)",
-      ingredients: [
-        { amt: "1 T", item: "White Wine" },
-        { amt: "1 T", item: "Butter" },
-        { amt: "2x 3 oz", item: "26/30 Prawns (tail off)" },
-        { amt: "1 ea", item: "Lemon Wedge" },
-      ],
-      tips: "Same as salad prawns but DOUBLE the prawns."
-    },
-    {
       name: "Steak w/ Blackening Spice",
       bill: "5-24 min",
       plate: "storm plate (warm)",
@@ -252,15 +161,6 @@ const STATIONS = {
         { amt: "2 t (#100)", item: "Confit Garlic Butter (cold)" },
       ],
       tips: "Cast iron to smoking point. Sear 2 min/side. Butter last 30 sec."
-    },
-    {
-      name: "Steak w/ Peppercorn",
-      bill: "3 min",
-      plate: "storm plate (warm)",
-      ingredients: [
-        { amt: "2 fl oz", item: "Peppercorn Sauce" },
-      ],
-      tips: "Simmer, no reduction. Pour on leading edge of steak."
     },
     {
       name: "Kids Buttered Noodles",
@@ -285,32 +185,6 @@ const STATIONS = {
         { amt: "2 ea", item: "Steak Frites Bread" },
       ],
       tips: "DO NOT REDUCE SAUCE. 5 sec boiling water."
-    },
-    {
-      name: "Side: Maple Butter Squash",
-      bill: "5 min",
-      plate: "side plate (warm)",
-      ingredients: [
-        { amt: "#100 scoop (2t)", item: "Maple Butter" },
-        { amt: "6 oz", item: "Roasted Red Kuri & Delicata Squash" },
-        { amt: "¼ t", item: "Chives (⅛\" sliced)" },
-      ],
-      tips: "Oven 4 min or panfry 2 min/side. Caramelized, knife goes through easy."
-    },
-    {
-      name: "Side: Summer Medley",
-      bill: "5 min",
-      plate: "side plate (warm)",
-      ingredients: [
-        { amt: "1 t", item: "Vegetable Oil" },
-        { amt: "4 oz", item: "Summer Squash/Carrot Portion" },
-        { amt: "2 oz", item: "Beet Portion" },
-        { amt: "Medium", item: "Fine Salt" },
-        { amt: "1 t", item: "Lemon Vinaigrette (well stirred)" },
-        { amt: "½ t", item: "Chives (⅛\" sliced)" },
-        { amt: "½ t", item: "Parsley (¼\" chopped)" },
-      ],
-      tips: "Cut sides down. Oven 4 min or panfry 2+2 min. Toss in bowl with dressing."
     },
   ],
   ENTREE: [
@@ -375,21 +249,6 @@ const STATIONS = {
       tips: "Bottom ¼ of grill. 2 min/side until caramelized. VEGAN = vegan equipment."
     },
     {
-      name: "Kids Burger",
-      bill: "8 min",
-      plate: "grey plate (warm)",
-      ingredients: [
-        { amt: "1 ea", item: "Burger Patty" },
-        { amt: "Medium", item: "Coarse Black Pepper" },
-        { amt: "Light", item: "Coarse Salt" },
-        { amt: "1 ea", item: "Burger Bun" },
-        { amt: "1 T", item: "Mayonnaise (crown only)" },
-        { amt: "5 oz", item: "French Fries" },
-        { amt: "1 fl oz", item: "Ketchup" },
-      ],
-      tips: "Light salt (kids). Mayo on crown only. Bamboo knotted pick."
-    },
-    {
       name: "Nashville Crispy Chicken",
       bill: "6 min",
       plate: "12\" white oval (warm)",
@@ -405,35 +264,6 @@ const STATIONS = {
         { amt: "1 t", item: "Nashville Dressing (well stirred)" },
       ],
       tips: "Fry 350°F for 5 min (165°F internal). Drizzle oil + spice after frying. Change paper towel every order."
-    },
-    {
-      name: "Cajun Chicken",
-      bill: "9 min",
-      plate: "brown rimmed plate (warm)",
-      ingredients: [
-        { amt: "2 ea", item: "Half Breasts (skin on, flapped)" },
-        { amt: "Dredge", item: "Cajun Spice" },
-        { amt: "1 t", item: "Confit Garlic Butter (melted) — ½t per breast" },
-        { amt: "1 portion", item: "Warm Potato Salad" },
-        { amt: "1 portion", item: "Coleslaw" },
-        { amt: "1 T", item: "Kale Oil (well shaken) — omit for ToGo" },
-      ],
-      tips: "Skin down 4 min → flip 4 min. NOT blackened. 165°F internal."
-    },
-    {
-      name: "Cajun Chicken Cheddar Sandwich",
-      bill: "9 min",
-      plate: "textured oval (warm)",
-      ingredients: [
-        { amt: "1 ea", item: "Half Breast (flapped)" },
-        { amt: "Dredge", item: "Cajun Spice" },
-        { amt: "½ t", item: "Confit Garlic Butter" },
-        { amt: "1 ea", item: "Burger Bun" },
-        { amt: "1 T", item: "Mayonnaise (crown)" },
-        { amt: "1 ea", item: "Sandwich Top (2 tomato, 1 lettuce)" },
-        { amt: "1 ea", item: "American Cheese Slice (on heel)" },
-      ],
-      tips: "Slice chicken in half, shingle over cheese to melt."
     },
     {
       name: "Carne Asada Tacos (2)",
@@ -457,27 +287,6 @@ const STATIONS = {
         { amt: "1 ea", item: "Lime Wedge" },
       ],
       tips: "Cook steak to medium. Slice ⅛\" across grain (~18-20 slices). Tortillas: 10 sec/side on grill."
-    },
-    {
-      name: "Pollo Asado Tacos (2)",
-      bill: "10 min",
-      plate: "brown rimmed plate + black bowl + taco stand",
-      ingredients: [
-        { amt: "1 ea", item: "Grilled Salad Chicken (Cajun)" },
-        { amt: "Medium", item: "Chipotle Powder" },
-        { amt: "2 ea", item: "Flour Tortillas (6\")" },
-        { amt: "2x #60 scoop", item: "Avocado Dip" },
-        { amt: "2 oz", item: "Green Cabbage (1/16\" sliced)" },
-        { amt: "1 fl oz", item: "Chipotle Mayonnaise (zigzag)" },
-        { amt: "1 T", item: "Pickled Red Onions (drained)" },
-        { amt: "1 T", item: "Feta (crumbled)" },
-        { amt: "1 T", item: "Charred Corn" },
-        { amt: "2 ea", item: "Cilantro Sprig (6\")" },
-        { amt: "3 fl oz", item: "Salsa Roja (well stirred)" },
-        { amt: "1.75 oz", item: "Spiced Tortilla Chips (10-11 ea)" },
-        { amt: "1 ea", item: "Lime Wedge" },
-      ],
-      tips: "Chicken ¼\" slices (~8-10). Same build as Carne Asada except protein."
     },
     {
       name: "Steak (Plain)",
@@ -509,31 +318,6 @@ const STATIONS = {
         { amt: "1 fl oz", item: "Ketchup" },
       ],
       tips: "Fries at 12 o'clock piled HIGH. Bread shingled up fries. Steak shingled up bread."
-    },
-    {
-      name: "Steak & Sushi",
-      bill: "7-13 min",
-      plate: "stone stacker + storm",
-      ingredients: [
-        { amt: "1 ea", item: "Sirloin/Filet/Striploin/Ribeye" },
-        { amt: "Medium", item: "Coarse Salt + Black Pepper" },
-        { amt: "2 fl oz", item: "Citrus Soy Sauce" },
-        { amt: "1 order", item: "Sushi (Spicy Cali / Wagyu Oshi / Salmon Aburi)" },
-        { amt: "1 t", item: "Chives" },
-        { amt: "⅛ t", item: "Sesame Seeds" },
-      ],
-      tips: "Slice ¼\" against grain on bias. Pour warmed citrus soy around steak."
-    },
-    {
-      name: "Steak w/ Truffle Butter",
-      bill: "5-14 min",
-      plate: "storm plate (warm)",
-      ingredients: [
-        { amt: "1 ea", item: "Sirloin/Filet/Striploin/Ribeye" },
-        { amt: "Medium", item: "Coarse Salt + Black Pepper" },
-        { amt: "1 T (#60 scoop)", item: "Truffle Butter (softened)" },
-      ],
-      tips: "Flatten butter slightly on top — not scoop shape."
     },
     {
       name: "Steak w/ Lobster Tail",
@@ -570,68 +354,6 @@ const STATIONS = {
       tips: "Flour → batter → fry 350°F 3-4 min to 140°F. Max 2 orders per basket."
     },
     {
-      name: "Side: French Fries",
-      bill: "3 min 15 sec",
-      plate: "textured oval + soy dish + fry tin",
-      ingredients: [
-        { amt: "8 oz", item: "French Fries" },
-        { amt: "Medium", item: "Fine Salt" },
-        { amt: "1 fl oz", item: "Ketchup" },
-      ],
-      tips: "350°F, 3m15s from frozen. Serve within 3 min or discard."
-    },
-    {
-      name: "Side: Truffle Fries",
-      bill: "4 min",
-      plate: "textured oval + soy dish + fry tin",
-      ingredients: [
-        { amt: "8 oz", item: "Fries" },
-        { amt: "Medium (½ t)", item: "Pepper Blend" },
-        { amt: "Medium", item: "Fine Salt" },
-        { amt: "1 t", item: "Garlic Truffle Oil" },
-        { amt: "1 fl oz", item: "Parmesan Cheese (microplaned)" },
-        { amt: "¼ t", item: "Chives (⅛\" sliced)" },
-        { amt: "1 fl oz", item: "Garlic Truffle Mayonnaise" },
-      ],
-      tips: "Pepper Blend = Black + White + Green + Pink peppercorns."
-    },
-    {
-      name: "Side: Yam Fries",
-      bill: "3 min",
-      plate: "textured oval + soy dish + fry tin",
-      ingredients: [
-        { amt: "8 oz", item: "Yam Fries (frozen)" },
-        { amt: "Medium", item: "Fine Salt" },
-        { amt: "1 fl oz", item: "Garlic Mayonnaise" },
-      ],
-      tips: "350°F, 2m30s. Season immediately."
-    },
-    {
-      name: "Side: Mashed Potatoes",
-      bill: "3 min",
-      plate: "small round plate (warm)",
-      ingredients: [
-        { amt: "#6 scoop (6 oz)", item: "Mashed Potato Portion" },
-        { amt: "¼ t", item: "Chives (⅛\" sliced)" },
-        { amt: "0.5 oz", item: "Crispy Potato Garnish" },
-      ],
-      addOns: [
-        { label: "Truffle Version", items: [
-          { amt: "#30 scoop (1 oz)", item: "Truffle Butter" },
-        ]},
-      ],
-      tips: "Microwave to 180°F ~2 min. Stir halfway. Truffle: mix butter fully in."
-    },
-    {
-      name: "Side: Garlic Bread",
-      bill: "3 min",
-      plate: "grey side plate (warm)",
-      ingredients: [
-        { amt: "1 portion (2 halves)", item: "Garlic Bread (pre-buttered, cold)" },
-      ],
-      tips: "400°F griddle, ~1m15s per side to golden brown. No weights on top."
-    },
-    {
       name: "Sesame Citrus Noodle Bowl",
       bill: "3-9 min",
       plate: "grey granite bowl (chilled)",
@@ -659,23 +381,430 @@ const STATIONS = {
       ],
       tips: "Pear puree: 8 circles 2\" from edge. Twist noodles for height. CHILLED bowl."
     },
+    {
+      name: "Side: French Fries",
+      bill: "3 min 15 sec",
+      plate: "textured oval + soy dish + fry tin",
+      ingredients: [
+        { amt: "8 oz", item: "French Fries" },
+        { amt: "Medium", item: "Fine Salt" },
+        { amt: "1 fl oz", item: "Ketchup" },
+      ],
+      tips: "350°F, 3m15s from frozen. Serve within 3 min or discard."
+    },
+    {
+      name: "Side: Mashed Potatoes",
+      bill: "3 min",
+      plate: "small round plate (warm)",
+      ingredients: [
+        { amt: "#6 scoop (6 oz)", item: "Mashed Potato Portion" },
+        { amt: "¼ t", item: "Chives (⅛\" sliced)" },
+        { amt: "0.5 oz", item: "Crispy Potato Garnish" },
+      ],
+      addOns: [
+        { label: "Truffle Version", items: [
+          { amt: "#30 scoop (1 oz)", item: "Truffle Butter" },
+        ]},
+      ],
+      tips: "Microwave to 180°F ~2 min. Stir halfway. Truffle: mix butter fully in."
+    },
+  ],
+  OVEN: [
+    {
+      name: "BBQ Pork Ribs (Half)",
+      bill: "10 min",
+      plate: "brown rimmed plate (warm)",
+      ingredients: [
+        { amt: "1 ea", item: "Half BBQ Pork Ribs (thawed, in package)" },
+        { amt: "1 T", item: "BBQ Sauce (paint before oven)" },
+        { amt: "1 T", item: "BBQ Sauce (brush after oven)" },
+        { amt: "1 portion", item: "Warm Potato Salad" },
+        { amt: "1 portion", item: "Coleslaw" },
+        { amt: "1 T", item: "Kale Oil (well shaken) — omit ToGo" },
+      ],
+      tips: "Microwave to 80-85°F (~1m30s). Oven to 180°F (~8-9 min). Steps 1-2 can be done pre-shift. Keep in plastic wrap to prevent drying."
+    },
+    {
+      name: "BBQ Pork Ribs (Full)",
+      bill: "10 min",
+      plate: "brown rimmed plate (warm)",
+      ingredients: [
+        { amt: "2 ea", item: "Half BBQ Pork Ribs (thawed, in package)" },
+        { amt: "1 fl oz", item: "BBQ Sauce (paint before oven)" },
+        { amt: "1 fl oz", item: "BBQ Sauce (brush after oven)" },
+        { amt: "1 portion", item: "Warm Potato Salad" },
+        { amt: "1 portion", item: "Coleslaw" },
+        { amt: "1 T", item: "Kale Oil (well shaken) — omit ToGo" },
+      ],
+      tips: "Cut full rack in half. Microwave 1m30s + 1 min per extra rack. Oven to 180°F. Shingle second half over first."
+    },
+    {
+      name: "Cajun Chicken",
+      bill: "9 min",
+      plate: "brown rimmed plate (warm)",
+      ingredients: [
+        { amt: "2 ea", item: "Half Breasts (skin on, flapped)" },
+        { amt: "Dredge", item: "Cajun Spice" },
+        { amt: "1 t", item: "Confit Garlic Butter (melted) — ½t/breast" },
+        { amt: "1 portion", item: "Warm Potato Salad" },
+        { amt: "1 portion", item: "Coleslaw" },
+        { amt: "1 T", item: "Kale Oil (well shaken) — omit ToGo" },
+      ],
+      tips: "Skin side down, press with tongs. Oven 8 min (CAN) / 11 min (USA). NOT BLACKENED. 165°F internal. Toss cajun before each dip."
+    },
+    {
+      name: "BBQ Combo (Half)",
+      bill: "10 min",
+      plate: "brown rimmed plate (warm)",
+      ingredients: [
+        { amt: "1 ea", item: "Half BBQ Pork Ribs (thawed)" },
+        { amt: "1 T", item: "BBQ Sauce (ribs before oven)" },
+        { amt: "½ Breast", item: "Cajun Chicken" },
+        { amt: "Dredge", item: "Cajun Spice" },
+        { amt: "½ t", item: "Confit Garlic Butter (melted)" },
+        { amt: "1 T", item: "BBQ Sauce (ribs after oven)" },
+        { amt: "1 portion", item: "Warm Potato Salad" },
+        { amt: "1 portion", item: "Coleslaw" },
+        { amt: "1 T", item: "Kale Oil (well shaken) — omit ToGo" },
+      ],
+      tips: "Cook ribs + chicken simultaneously. Shingle cajun breast over ribs to the right."
+    },
+    {
+      name: "BBQ Combo (Full)",
+      bill: "10 min",
+      plate: "brown rimmed plate (warm)",
+      ingredients: [
+        { amt: "2 ea", item: "Half BBQ Pork Ribs (thawed)" },
+        { amt: "1 fl oz", item: "BBQ Sauce (ribs before oven)" },
+        { amt: "2x Half Breast", item: "Cajun Chicken" },
+        { amt: "Dredge", item: "Cajun Spice" },
+        { amt: "1 t", item: "Confit Garlic Butter (melted)" },
+        { amt: "1 fl oz", item: "BBQ Sauce (ribs after oven)" },
+        { amt: "1 portion", item: "Warm Potato Salad" },
+        { amt: "1 portion", item: "Coleslaw" },
+        { amt: "1 T", item: "Kale Oil (well shaken) — omit ToGo" },
+      ],
+      tips: "Two cajun breasts side by side for full combo."
+    },
+    {
+      name: "Pizza Margherita",
+      bill: "10 min (forno) / 8 min (doyon)",
+      plate: "12\" pizza plate (warm) + stand if shared",
+      ingredients: [
+        { amt: "1 ea", item: "10 oz Pizza Dough" },
+        { amt: "2 fl oz", item: "San Marzano Pizza Sauce" },
+        { amt: "1 ea (3.5 oz)", item: "Fresh Mozzarella (1\"x¼\" slices)" },
+        { amt: "Light", item: "Fine Salt" },
+        { amt: "1 T (0.2 oz)", item: "Parmesan Cheese (microplaned)" },
+        { amt: "1 fl oz (15-16 ea)", item: "Basil Leaves (1\"-2\" torn)" },
+      ],
+      tips: "Dough: thaw 24h min, discard after 72h. Stretch to 12.5\". Tilt test. Brush rim olive oil. Basil LAST before passthrough."
+    },
+    {
+      name: "Pizza Margherita (GA)",
+      bill: "9 min",
+      plate: "12\" pizza plate (warm) + stand if shared",
+      ingredients: [
+        { amt: "1 portion", item: "Gluten Free Pizza Crust" },
+        { amt: "2 fl oz", item: "San Marzano Pizza Sauce" },
+        { amt: "3.5 oz", item: "Fresh Mozzarella (1\"x¼\" slices)" },
+        { amt: "Light", item: "Fine Salt" },
+        { amt: "1 T (0.2 oz)", item: "Parmesan Cheese (microplaned)" },
+        { amt: "1 fl oz (15-16 ea)", item: "Basil Leaves (1\"-2\" torn)" },
+      ],
+      tips: "GF crust from freezer. Metal paddle to release from deck. Tilt test. Olive oil rim."
+    },
+    {
+      name: "Pizza Kale + Mushroom",
+      bill: "10 min (forno) / 8 min (doyon)",
+      plate: "12\" pizza plate (warm) + stand if shared",
+      ingredients: [
+        { amt: "1 ea", item: "10 oz Pizza Dough" },
+        { amt: "#16 scoop", item: "Vegan Mayonnaise" },
+        { amt: "0.5 oz", item: "Green Kale (stemmed, 1\"-2\" leaves)" },
+        { amt: "4 oz (#8 scoop)", item: "Soy Ginger Mushroom Mix" },
+        { amt: "#30 scoop", item: "Caramelized Onions" },
+        { amt: "2x #10 scoop (3 oz)", item: "Pizza Cheese" },
+      ],
+      tips: "Kale goes UNDER toppings (protected). DO NOT pinch/deflate dough. Max 1\" outer rim."
+    },
+    {
+      name: "Pizza Kale + Mushroom (GA)",
+      bill: "9 min",
+      plate: "12\" pizza plate (warm) + stand if shared",
+      ingredients: [
+        { amt: "4 oz", item: "Sliced Mushrooms (¼\" sliced)" },
+        { amt: "1 T", item: "Vegetable Oil" },
+        { amt: "Medium", item: "Fine Salt" },
+        { amt: "Medium", item: "Coarse Black Pepper" },
+        { amt: "1 portion", item: "Gluten Free Pizza Crust" },
+        { amt: "#16 scoop", item: "Vegan Mayonnaise" },
+        { amt: "0.5 oz", item: "Green Kale (stemmed, 1\"-2\" leaves)" },
+        { amt: "#30 scoop", item: "Caramelized Onions" },
+        { amt: "2x #10 scoop (3 oz)", item: "Pizza Cheese" },
+      ],
+      tips: "Sauté mushrooms ~2 min to light gold. GF crust from freezer. Metal paddle to release."
+    },
+    {
+      name: "Pizza Kale + Mushroom Vegan",
+      bill: "10 min (forno) / 8 min (doyon)",
+      plate: "12\" pizza plate (warm) + stand if shared",
+      ingredients: [
+        { amt: "1 ea", item: "10 oz Pizza Dough" },
+        { amt: "#16 scoop", item: "Vegan Mayonnaise" },
+        { amt: "0.5 oz", item: "Green Kale (stemmed, 1\"-2\" leaves)" },
+        { amt: "4 oz (#8 scoop)", item: "Soy Ginger Mushroom Mix" },
+        { amt: "#30 scoop", item: "Caramelized Onions" },
+        { amt: "2x #10 scoop (3 oz)", item: "Vegan Cheese" },
+      ],
+      tips: "Same as regular K+M but VEGAN CHEESE. ALL VEGAN EQUIPMENT. No animal contact."
+    },
+    {
+      name: "Pizza Prosciutto + Arugula",
+      bill: "10 min (forno) / 8 min (doyon)",
+      plate: "12\" pizza plate (warm) + stand if shared",
+      ingredients: [
+        { amt: "1 ea", item: "10 oz Pizza Dough" },
+        { amt: "2 fl oz", item: "San Marzano Pizza Sauce" },
+        { amt: "1 ea (3.5 oz)", item: "Fresh Mozzarella (1\"x¼\" slices)" },
+        { amt: "Light", item: "Fine Salt" },
+        { amt: "1 ea (2 oz)", item: "Prosciutto Portion" },
+        { amt: "0.5 oz", item: "Arugula" },
+        { amt: "½ t", item: "Olive Oil (dress arugula)" },
+        { amt: "1 T (0.2 oz)", item: "Parmesan Cheese (microplaned)" },
+      ],
+      tips: "Prosciutto goes on AFTER cooking. Toss arugula w/ olive oil. Add arugula + parm after cutting."
+    },
+    {
+      name: "Pizza Queen Bee",
+      bill: "10 min (forno) / 8 min (doyon)",
+      plate: "12\" pizza plate (warm) + stand if shared",
+      ingredients: [
+        { amt: "1 ea", item: "10 oz Pizza Dough" },
+        { amt: "2 fl oz", item: "San Marzano Pizza Sauce" },
+        { amt: "1 ea / 0.5 oz", item: "Red Onion (⅛\" ring, halved)" },
+        { amt: "1 ea (2 oz)", item: "Sliced Capicola" },
+        { amt: "#40 scoop (1 oz)", item: "Chorizo (raw ½\" chunks, 14-15 pcs)" },
+        { amt: "1 ea (3.5 oz)", item: "Fresh Mozzarella (1\"x¼\" slices)" },
+        { amt: "Light", item: "Fine Salt" },
+        { amt: "1 T (0.2 oz)", item: "Parmesan Cheese (microplaned)" },
+        { amt: "1 T", item: "Hot Honey (room temp, zigzag)" },
+        { amt: "¼ t", item: "Chili Flakes" },
+        { amt: "1 fl oz (14-16 ea)", item: "Basil Leaves (1\"-2\" torn)" },
+      ],
+      tips: "Leave capicola exposed for caramelization. Hot honey in 16 zigzag lines. Parm + honey + chili + basil after cutting."
+    },
+    {
+      name: "Lobster Tail (Add-On)",
+      bill: "7 min",
+      plate: "small round plate (warm)",
+      ingredients: [
+        { amt: "1 portion", item: "Lobster Tail (5-6 oz)" },
+        { amt: "½ t", item: "Confit Garlic Butter (before oven)" },
+        { amt: "½ t", item: "Confit Garlic Butter (after oven)" },
+        { amt: "Light", item: "Cajun Spice" },
+        { amt: "¼ t", item: "Chives (⅛\" sliced)" },
+      ],
+      tips: "Fan tail on oven pan. Oven 7 min to 140°F. Butter + cajun + chives after. Add share plate for shell."
+    },
+    {
+      name: "Salad Chicken (Plain)",
+      bill: "9 min (CAN) / 12 min (ON)",
+      plate: "n/a (on lifter for expeditor)",
+      ingredients: [
+        { amt: "1 ea", item: "Half Breast (skin on, flapped)" },
+        { amt: "Medium", item: "Coarse Salt" },
+        { amt: "Medium", item: "Black Pepper" },
+      ],
+      tips: "Remove skin. Presentation side up. Oven 8 min (CAN) / 11 min (USA). 165°F. Rest 1 min, ¼\" slices, lifter."
+    },
+    {
+      name: "Salad Chicken (Cajun)",
+      bill: "9 min (CAN) / 12 min (ON)",
+      plate: "n/a (on lifter for expeditor)",
+      ingredients: [
+        { amt: "1 ea", item: "Half Breast (skin on, flapped)" },
+        { amt: "Dredge", item: "Cajun Spice" },
+        { amt: "½ t", item: "Confit Garlic Butter" },
+      ],
+      tips: "Remove skin, dredge both sides. Drizzle garlic butter before oven. 165°F. Rest 1 min, ¼\" slices."
+    },
+    {
+      name: "Salad Chicken (Garlic)",
+      bill: "9 min (CAN) / 12 min (ON/USA)",
+      plate: "n/a (on lifter for expeditor)",
+      ingredients: [
+        { amt: "1 ea", item: "Half Breast (skin on, flapped)" },
+        { amt: "Medium", item: "Coarse Salt" },
+        { amt: "Medium", item: "Black Pepper" },
+        { amt: "½ t", item: "Confit Garlic Butter" },
+      ],
+      tips: "Remove skin. Season + drizzle garlic butter. Oven 8 min (CAN) / 11 min (USA). 165°F."
+    },
+    {
+      name: "Salmon w/ Blackening Spice",
+      bill: "8 min",
+      plate: "storm plate (warm)",
+      ingredients: [
+        { amt: "6 oz", item: "Salmon Filet" },
+        { amt: "Dredge", item: "Cajun Spice" },
+        { amt: "1 portion", item: "Asparagus or Broccolini" },
+        { amt: "2x #8 scoop (6 oz)", item: "Steamed Jasmine Rice" },
+        { amt: "#40 scoop", item: "Green Onion (⅛\" straight cut)" },
+        { amt: "#40 scoop", item: "Crispy Onions" },
+        { amt: "2 t (#100 scoop)", item: "Confit Garlic Butter (cold)" },
+        { amt: "1 T", item: "Micro Greens" },
+        { amt: "1 ea", item: "Lemon Wedge" },
+      ],
+      tips: "Oven 7 min to 120°F (carryover → 145°F). Rice: microwave 2 min 180°F, NO portion bag. Mix onions into rice, NO CLUMPS."
+    },
+    {
+      name: "Salmon w/ Feta Caper Dill Aioli",
+      bill: "8 min",
+      plate: "storm plate (warm)",
+      ingredients: [
+        { amt: "6 oz", item: "Salmon Filet" },
+        { amt: "Medium", item: "Coarse Salt" },
+        { amt: "Medium", item: "Coarse Black Pepper" },
+        { amt: "1 portion", item: "Asparagus or Broccolini" },
+        { amt: "2x #8 scoop (6 oz)", item: "Steamed Jasmine Rice" },
+        { amt: "#40 scoop", item: "Green Onion (⅛\" straight cut)" },
+        { amt: "#40 scoop", item: "Crispy Onions" },
+        { amt: "1 fl oz", item: "Feta Caper Dill Aioli (2 smears)" },
+        { amt: "#30 scoop (0.5 oz)", item: "Shaved Fennel (1/16\" sliced)" },
+        { amt: "½ t", item: "Lemon Vinaigrette (well stirred)" },
+        { amt: "1 T", item: "Micro Greens" },
+      ],
+      tips: "Oven 7 min to 120°F. Aioli: 1T at 2 o'clock + 1T at 8 o'clock, smear with spoon. Fennel slaw on top."
+    },
+    {
+      name: "Warm 3 Cheese + Spinach Dip",
+      bill: "4 min",
+      plate: "brown rimmed plate, large stacker (warm)",
+      ingredients: [
+        { amt: "2 ea", item: "Ciabatta Bread — OR 3.5 oz Nacho Chips" },
+        { amt: "1½ t", item: "Olive Oil (divided)" },
+        { amt: "7 oz", item: "Feta and Spinach Dip" },
+        { amt: "1 T", item: "Feta Cheese (crumbled ¼\")" },
+        { amt: "1 t", item: "Chives (⅛\" sliced)" },
+      ],
+      tips: "Ciabatta: cut 12 triangles, oven 3-4 min golden. Dip: microwave 40s + stir + 40s to 180°F. Nachos: 20-21 pcs."
+    },
+  ],
+  SIDES: [
+    {
+      name: "Warm Potato Salad",
+      bill: "7 min",
+      plate: "small round plate (warm)",
+      ingredients: [
+        { amt: "6 oz", item: "Yukon Potatoes" },
+        { amt: "#40 scoop (0.5 oz)", item: "Corn" },
+        { amt: "#40 scoop (0.5 oz)", item: "Bacon (¼\"-½\", 90% cooked)" },
+        { amt: "1 t", item: "Confit Garlic Butter" },
+        { amt: "1½ fl oz", item: "Potato Salad Dressing" },
+        { amt: "¼ t", item: "Chives (⅛\" sliced)" },
+      ],
+      tips: "Potatoes: oven 5-6 min golden. Add corn+bacon+butter 1 min. Fold with dressing."
+    },
+    {
+      name: "Coleslaw",
+      bill: "2 min",
+      plate: "small round plate (chilled)",
+      ingredients: [
+        { amt: "2.75 oz", item: "Coleslaw" },
+        { amt: "#40 scoop", item: "Coleslaw Dressing" },
+      ],
+      tips: "Toss fresh to order. Pile high. Change bowl every 20 min. Mix dressing in for ToGo."
+    },
+    {
+      name: "Asparagus",
+      bill: "2-5 min",
+      plate: "small round plate (warm)",
+      ingredients: [
+        { amt: "4 oz", item: "Asparagus Portion (blanched)" },
+        { amt: "½ T", item: "Butter" },
+        { amt: "1 T", item: "Water" },
+        { amt: "⅛ t", item: "Fine Salt" },
+        { amt: "⅛ t", item: "Black Pepper" },
+      ],
+      tips: "Panfry: med heat+lid 2 min. Oven: 3 min. Grill: 2.5 min/side. NO browning."
+    },
+    {
+      name: "Broccolini",
+      bill: "5 min",
+      plate: "share plate (warm)",
+      ingredients: [
+        { amt: "1 t", item: "Vegetable Oil (panfry only)" },
+        { amt: "3.5 oz", item: "Blanched & Seasoned Broccolini" },
+        { amt: "½ t", item: "Fresh Squeezed Lemon Juice" },
+        { amt: "1 t", item: "Parmesan Cheese (microplaned)" },
+      ],
+      tips: "Panfry 1.5 min/side. Oven 4 min. Grill 1.5 min/side. Light caramelization only."
+    },
+    {
+      name: "Green Beans",
+      bill: "3-4 min",
+      plate: "small round plate (warm)",
+      ingredients: [
+        { amt: "1 T", item: "Butter" },
+        { amt: "1 T", item: "Water" },
+        { amt: "5 oz", item: "Blanched Green Beans" },
+        { amt: "Light", item: "Fine Salt" },
+        { amt: "Light", item: "Black Pepper" },
+      ],
+      tips: "Panfry: med heat+lid 2 min. Oven: 3 min. Vibrant green, NO caramelization."
+    },
+    {
+      name: "Spring Onion Rice",
+      bill: "3 min",
+      plate: "appropriate plate (warmed)",
+      ingredients: [
+        { amt: "6 oz (2x #8 scoop)", item: "Steamed Jasmine Rice" },
+        { amt: "#40 scoop", item: "Green Onion (⅛\" straight cut)" },
+        { amt: "#40 scoop", item: "Crispy Onions" },
+      ],
+      tips: "Microwave 2 min to 180°F — NO PORTION BAG. Mix with fork, NO CLUMPS. Poke Bowl: +1.5 fl oz Soy Ginger Vin."
+    },
+    {
+      name: "Summer Medley",
+      bill: "5 min",
+      plate: "side plate (warm)",
+      ingredients: [
+        { amt: "1 t", item: "Vegetable Oil" },
+        { amt: "4 oz", item: "Summer Squash/Carrot Portion" },
+        { amt: "2 oz", item: "Beet Portion" },
+        { amt: "Medium", item: "Fine Salt" },
+        { amt: "1 t", item: "Lemon Vinaigrette (well stirred)" },
+        { amt: "½ t", item: "Chives (⅛\" sliced)" },
+        { amt: "½ t", item: "Parsley (¼\" chopped)" },
+      ],
+      tips: "Cut sides down. Oven 4 min or panfry 2+2 min. Toss in bowl. Plate caramelized side up."
+    },
   ],
 };
 
 const amtColor = (amt) => {
   const a = amt.toLowerCase();
   if (a.includes("heavy")) return "#ef4444";
-  if (a.includes("medium")) return "#f59e0b";
+  if (a.includes("medium")) return "#f0b429";
   if (a.includes("light")) return "#22c55e";
-  if (a.includes("dredge")) return "#a855f7";
-  return "var(--text-primary)";
+  if (a.includes("dredge")) return "#c084fc";
+  return "#e8dcc8";
+};
+
+const T = {
+  navy: "#1e3a5f",
+  navyDk: "#0f2440",
+  gold: "#c9a84c",
+  bg: "linear-gradient(160deg, #0b1929 0%, #132a44 50%, #0f2440 100%)",
+  header: "linear-gradient(90deg, #1e3a5f 0%, #163352 100%)",
 };
 
 export default function App() {
   const [station, setStation] = useState("PANFRY");
   const [search, setSearch] = useState("");
   const [expanded, setExpanded] = useState(null);
-  const [mode, setMode] = useState("study"); // study or quiz
+  const [mode, setMode] = useState("study");
   const [quizDish, setQuizDish] = useState(null);
   const [showAnswers, setShowAnswers] = useState(false);
 
@@ -689,100 +818,51 @@ export default function App() {
     );
   }, [station, search]);
 
-  const startQuiz = (dish) => {
-    setQuizDish(dish);
-    setShowAnswers(false);
-    setMode("quiz");
-  };
-
-  const backToStudy = () => {
-    setMode("study");
-    setQuizDish(null);
-    setShowAnswers(false);
-  };
+  const startQuiz = (dish) => { setQuizDish(dish); setShowAnswers(false); setMode("quiz"); };
+  const backToStudy = () => { setMode("study"); setQuizDish(null); setShowAnswers(false); };
 
   return (
-    <div style={{
-      minHeight: "100vh",
-      background: "linear-gradient(135deg, #0f172a 0%, #1e293b 100%)",
-      color: "#e2e8f0",
-      fontFamily: "'Segoe UI', system-ui, -apple-system, sans-serif",
-      padding: "0",
-    }}>
+    <div style={{ minHeight: "100vh", background: T.bg, color: "#e2e8f0", fontFamily: "'Segoe UI', system-ui, sans-serif" }}>
       {/* Header */}
       <div style={{
-        background: "linear-gradient(90deg, #b91c1c 0%, #991b1b 100%)",
-        padding: "16px 20px",
-        position: "sticky",
-        top: 0,
-        zIndex: 100,
-        boxShadow: "0 4px 20px rgba(0,0,0,0.4)",
+        background: T.header, padding: "16px 20px", position: "sticky", top: 0, zIndex: 100,
+        boxShadow: "0 4px 24px rgba(0,0,0,0.5)", borderBottom: `2px solid ${T.gold}`,
       }}>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "12px" }}>
           <div>
-            <div style={{ fontSize: "22px", fontWeight: 800, letterSpacing: "-0.5px", color: "#fff" }}>
+            <div style={{ fontSize: "22px", fontWeight: 800, letterSpacing: "-0.5px", color: T.gold }}>
               🍳 Earls Spec Trainer
             </div>
-            <div style={{ fontSize: "12px", color: "#fca5a5", marginTop: "2px" }}>
-              {mode === "study" ? `${dishes.length} dishes` : "Quiz Mode"}
+            <div style={{ fontSize: "12px", color: "rgba(201,168,76,0.7)", marginTop: "2px" }}>
+              {mode === "study" ? `${dishes.length} dishes · ${station}` : "Quiz Mode"}
             </div>
           </div>
           {mode === "quiz" && (
             <button onClick={backToStudy} style={{
-              background: "rgba(255,255,255,0.2)",
-              border: "none",
-              color: "#fff",
-              padding: "8px 16px",
-              borderRadius: "8px",
-              fontSize: "14px",
-              fontWeight: 600,
-              cursor: "pointer",
+              background: "rgba(201,168,76,0.2)", border: `1px solid ${T.gold}`, color: T.gold,
+              padding: "8px 16px", borderRadius: "8px", fontSize: "14px", fontWeight: 600, cursor: "pointer",
             }}>← Back</button>
           )}
         </div>
-
-        {mode === "study" && (
-          <>
-            {/* Station Tabs */}
-            <div style={{ display: "flex", gap: "6px", marginBottom: "10px" }}>
-              {Object.keys(STATIONS).map(s => (
-                <button key={s} onClick={() => { setStation(s); setExpanded(null); setSearch(""); }} style={{
-                  flex: 1,
-                  padding: "8px 4px",
-                  borderRadius: "8px",
-                  border: "none",
-                  fontSize: "13px",
-                  fontWeight: 700,
-                  cursor: "pointer",
-                  background: station === s ? "#fff" : "rgba(255,255,255,0.15)",
-                  color: station === s ? "#991b1b" : "#fecaca",
-                  transition: "all 0.2s",
-                }}>
-                  {s}
-                </button>
-              ))}
-            </div>
-
-            {/* Search */}
-            <input
-              type="text"
-              placeholder="🔍 Search dish or ingredient..."
-              value={search}
-              onChange={e => setSearch(e.target.value)}
-              style={{
-                width: "100%",
-                padding: "10px 14px",
-                borderRadius: "10px",
-                border: "none",
-                fontSize: "14px",
-                background: "rgba(255,255,255,0.15)",
-                color: "#fff",
-                outline: "none",
-                boxSizing: "border-box",
-              }}
-            />
-          </>
-        )}
+        {mode === "study" && (<>
+          <div style={{ display: "flex", gap: "5px", marginBottom: "10px", flexWrap: "wrap" }}>
+            {Object.keys(STATIONS).map(s => (
+              <button key={s} onClick={() => { setStation(s); setExpanded(null); setSearch(""); }} style={{
+                flex: 1, minWidth: "60px", padding: "8px 4px", borderRadius: "8px",
+                border: station === s ? `2px solid ${T.gold}` : "1px solid rgba(255,255,255,0.12)",
+                fontSize: "12px", fontWeight: 700, cursor: "pointer", letterSpacing: "0.5px",
+                background: station === s ? T.gold : "rgba(255,255,255,0.06)",
+                color: station === s ? T.navyDk : "rgba(201,168,76,0.8)", transition: "all 0.2s",
+              }}>{s}</button>
+            ))}
+          </div>
+          <input type="text" placeholder="🔍 Search dish or ingredient..." value={search}
+            onChange={e => setSearch(e.target.value)} style={{
+              width: "100%", padding: "10px 14px", borderRadius: "10px",
+              border: "1px solid rgba(201,168,76,0.25)", fontSize: "14px",
+              background: "rgba(255,255,255,0.08)", color: "#fff", outline: "none", boxSizing: "border-box",
+            }} />
+        </>)}
       </div>
 
       {/* Content */}
@@ -792,81 +872,46 @@ export default function App() {
             const isOpen = expanded === i;
             return (
               <div key={i} style={{
-                background: isOpen ? "rgba(255,255,255,0.08)" : "rgba(255,255,255,0.04)",
-                borderRadius: "14px",
-                marginBottom: "8px",
-                border: isOpen ? "1px solid rgba(185,28,28,0.4)" : "1px solid rgba(255,255,255,0.06)",
-                overflow: "hidden",
-                transition: "all 0.2s",
+                background: isOpen ? "rgba(255,255,255,0.07)" : "rgba(255,255,255,0.04)",
+                borderRadius: "14px", marginBottom: "8px", overflow: "hidden", transition: "all 0.2s",
+                border: isOpen ? `1px solid rgba(201,168,76,0.35)` : "1px solid rgba(255,255,255,0.06)",
               }}>
-                {/* Dish Header */}
                 <div onClick={() => setExpanded(isOpen ? null : i)} style={{
-                  padding: "14px 16px",
-                  cursor: "pointer",
-                  display: "flex",
-                  justifyContent: "space-between",
-                  alignItems: "center",
+                  padding: "14px 16px", cursor: "pointer", display: "flex", justifyContent: "space-between", alignItems: "center",
                 }}>
                   <div>
                     <div style={{ fontSize: "15px", fontWeight: 700, color: "#fff" }}>{dish.name}</div>
-                    <div style={{ fontSize: "11px", color: "#94a3b8", marginTop: "3px" }}>
-                      ⏱ {dish.bill} · {dish.ingredients.length} items
-                    </div>
+                    <div style={{ fontSize: "11px", color: "#94a3b8", marginTop: "3px" }}>⏱ {dish.bill} · {dish.ingredients.length} items</div>
                   </div>
                   <div style={{ display: "flex", gap: "6px", alignItems: "center" }}>
                     <button onClick={(e) => { e.stopPropagation(); startQuiz(dish); }} style={{
-                      background: "#b91c1c",
-                      border: "none",
-                      color: "#fff",
-                      padding: "5px 10px",
-                      borderRadius: "6px",
-                      fontSize: "11px",
-                      fontWeight: 700,
-                      cursor: "pointer",
+                      background: T.gold, border: "none", color: T.navyDk, padding: "5px 10px",
+                      borderRadius: "6px", fontSize: "11px", fontWeight: 700, cursor: "pointer",
                     }}>QUIZ</button>
-                    <span style={{ fontSize: "18px", color: "#64748b", transform: isOpen ? "rotate(180deg)" : "rotate(0deg)", transition: "transform 0.2s" }}>▾</span>
+                    <span style={{ fontSize: "18px", color: "#94a3b8", transform: isOpen ? "rotate(180deg)" : "rotate(0deg)", transition: "transform 0.2s" }}>▾</span>
                   </div>
                 </div>
-
-                {/* Expanded Content */}
                 {isOpen && (
                   <div style={{ padding: "0 16px 16px" }}>
-                    <div style={{ fontSize: "10px", color: "#64748b", marginBottom: "10px", textTransform: "uppercase", letterSpacing: "1px" }}>
-                      🍽 {dish.plate}
-                    </div>
-
-                    {/* Ingredients Table */}
+                    <div style={{ fontSize: "10px", color: "#94a3b8", marginBottom: "10px", textTransform: "uppercase", letterSpacing: "1px" }}>🍽 {dish.plate}</div>
                     <div style={{ background: "rgba(0,0,0,0.3)", borderRadius: "10px", overflow: "hidden" }}>
                       {dish.ingredients.map((ing, j) => (
                         <div key={j} style={{
-                          display: "flex",
-                          padding: "10px 12px",
+                          display: "flex", padding: "10px 12px", alignItems: "center",
                           borderBottom: j < dish.ingredients.length - 1 ? "1px solid rgba(255,255,255,0.05)" : "none",
-                          alignItems: "center",
                         }}>
-                          <span style={{
-                            minWidth: "90px",
-                            fontSize: "14px",
-                            fontWeight: 800,
-                            color: amtColor(ing.amt),
-                            fontFamily: "'Courier New', monospace",
-                          }}>{ing.amt}</span>
+                          <span style={{ minWidth: "90px", fontSize: "14px", fontWeight: 800, color: amtColor(ing.amt), fontFamily: "'Courier New', monospace" }}>{ing.amt}</span>
                           <span style={{ fontSize: "13px", color: "#cbd5e1" }}>{ing.item}</span>
                         </div>
                       ))}
                     </div>
-
-                    {/* Add-ons */}
                     {dish.addOns && dish.addOns.map((addon, k) => (
                       <div key={k} style={{ marginTop: "10px" }}>
-                        <div style={{ fontSize: "11px", fontWeight: 700, color: "#f59e0b", marginBottom: "6px", textTransform: "uppercase" }}>
-                          ＋ {addon.label}
-                        </div>
-                        <div style={{ background: "rgba(245,158,11,0.08)", borderRadius: "8px", border: "1px solid rgba(245,158,11,0.15)" }}>
+                        <div style={{ fontSize: "11px", fontWeight: 700, color: T.gold, marginBottom: "6px", textTransform: "uppercase" }}>＋ {addon.label}</div>
+                        <div style={{ background: "rgba(201,168,76,0.06)", borderRadius: "8px", border: "1px solid rgba(201,168,76,0.15)" }}>
                           {addon.items.map((ai, l) => (
                             <div key={l} style={{
-                              display: "flex",
-                              padding: "8px 12px",
+                              display: "flex", padding: "8px 12px",
                               borderBottom: l < addon.items.length - 1 ? "1px solid rgba(255,255,255,0.04)" : "none",
                             }}>
                               <span style={{ minWidth: "90px", fontSize: "13px", fontWeight: 800, fontFamily: "'Courier New', monospace", color: amtColor(ai.amt) }}>{ai.amt}</span>
@@ -876,21 +921,12 @@ export default function App() {
                         </div>
                       </div>
                     ))}
-
-                    {/* Tips */}
                     {dish.tips && (
                       <div style={{
-                        marginTop: "12px",
-                        padding: "10px 12px",
-                        background: "rgba(34,197,94,0.08)",
-                        borderRadius: "8px",
-                        border: "1px solid rgba(34,197,94,0.15)",
-                        fontSize: "12px",
-                        color: "#86efac",
-                        lineHeight: 1.5,
-                      }}>
-                        💡 {dish.tips}
-                      </div>
+                        marginTop: "12px", padding: "10px 12px", background: "rgba(34,197,94,0.08)",
+                        borderRadius: "8px", border: "1px solid rgba(34,197,94,0.15)",
+                        fontSize: "12px", color: "#86efac", lineHeight: 1.5,
+                      }}>💡 {dish.tips}</div>
                     )}
                   </div>
                 )}
@@ -898,53 +934,35 @@ export default function App() {
             );
           })
         ) : quizDish && (
-          /* Quiz Mode */
           <div>
             <div style={{
-              textAlign: "center",
-              padding: "20px",
-              background: "rgba(255,255,255,0.06)",
-              borderRadius: "16px",
-              marginBottom: "16px",
+              textAlign: "center", padding: "20px", background: "rgba(201,168,76,0.06)",
+              borderRadius: "16px", marginBottom: "16px", border: "1px solid rgba(201,168,76,0.2)",
             }}>
               <div style={{ fontSize: "24px", fontWeight: 800, color: "#fff" }}>{quizDish.name}</div>
-              <div style={{ fontSize: "13px", color: "#94a3b8", marginTop: "6px" }}>
-                How many ingredients? What are the amounts?
-              </div>
+              <div style={{ fontSize: "13px", color: "#94a3b8", marginTop: "6px" }}>How many ingredients? What are the amounts?</div>
               <div style={{ fontSize: "40px", marginTop: "12px" }}>🧠</div>
             </div>
-
-            {/* Quiz: show items, hide amounts */}
             <div style={{ background: "rgba(0,0,0,0.3)", borderRadius: "12px", overflow: "hidden", marginBottom: "12px" }}>
               {quizDish.ingredients.map((ing, j) => (
                 <div key={j} style={{
-                  display: "flex",
-                  padding: "12px 14px",
+                  display: "flex", padding: "12px 14px", alignItems: "center",
                   borderBottom: j < quizDish.ingredients.length - 1 ? "1px solid rgba(255,255,255,0.05)" : "none",
-                  alignItems: "center",
                 }}>
                   <span style={{
-                    minWidth: "90px",
-                    fontSize: "14px",
-                    fontWeight: 800,
-                    fontFamily: "'Courier New', monospace",
+                    minWidth: "90px", fontSize: "14px", fontWeight: 800, fontFamily: "'Courier New', monospace",
                     color: showAnswers ? amtColor(ing.amt) : "#475569",
                     background: showAnswers ? "none" : "rgba(255,255,255,0.06)",
-                    borderRadius: "4px",
-                    padding: showAnswers ? "0" : "2px 6px",
-                    transition: "all 0.3s",
-                  }}>
-                    {showAnswers ? ing.amt : "???"}
-                  </span>
+                    borderRadius: "4px", padding: showAnswers ? "0" : "2px 6px", transition: "all 0.3s",
+                  }}>{showAnswers ? ing.amt : "???"}</span>
                   <span style={{ fontSize: "14px", color: "#e2e8f0" }}>{ing.item}</span>
                 </div>
               ))}
             </div>
-
             {quizDish.addOns && showAnswers && quizDish.addOns.map((addon, k) => (
               <div key={k} style={{ marginBottom: "8px" }}>
-                <div style={{ fontSize: "11px", fontWeight: 700, color: "#f59e0b", marginBottom: "4px" }}>＋ {addon.label}</div>
-                <div style={{ background: "rgba(245,158,11,0.08)", borderRadius: "8px" }}>
+                <div style={{ fontSize: "11px", fontWeight: 700, color: T.gold, marginBottom: "4px" }}>＋ {addon.label}</div>
+                <div style={{ background: "rgba(201,168,76,0.06)", borderRadius: "8px" }}>
                   {addon.items.map((ai, l) => (
                     <div key={l} style={{ display: "flex", padding: "8px 12px" }}>
                       <span style={{ minWidth: "90px", fontWeight: 800, fontFamily: "monospace", fontSize: "13px", color: amtColor(ai.amt) }}>{ai.amt}</span>
@@ -954,54 +972,22 @@ export default function App() {
                 </div>
               </div>
             ))}
-
             {showAnswers && quizDish.tips && (
-              <div style={{
-                padding: "10px 12px",
-                background: "rgba(34,197,94,0.08)",
-                borderRadius: "8px",
-                fontSize: "12px",
-                color: "#86efac",
-                marginBottom: "12px",
-              }}>
-                💡 {quizDish.tips}
-              </div>
+              <div style={{ padding: "10px 12px", background: "rgba(34,197,94,0.08)", borderRadius: "8px", fontSize: "12px", color: "#86efac", marginBottom: "12px" }}>💡 {quizDish.tips}</div>
             )}
-
             <button onClick={() => setShowAnswers(!showAnswers)} style={{
-              width: "100%",
-              padding: "16px",
-              borderRadius: "12px",
-              border: "none",
-              fontSize: "16px",
-              fontWeight: 800,
-              cursor: "pointer",
-              background: showAnswers ? "#166534" : "#b91c1c",
-              color: "#fff",
-              marginBottom: "8px",
-              transition: "all 0.2s",
-            }}>
-              {showAnswers ? "✅ Hide Answers" : "👀 Show Answers"}
-            </button>
-
+              width: "100%", padding: "16px", borderRadius: "12px", border: "none", fontSize: "16px", fontWeight: 800,
+              cursor: "pointer", background: showAnswers ? "#166534" : T.gold,
+              color: showAnswers ? "#fff" : T.navyDk, marginBottom: "8px", transition: "all 0.2s",
+            }}>{showAnswers ? "✅ Hide Answers" : "👀 Show Answers"}</button>
             <button onClick={() => {
               const allDishes = STATIONS[station];
               const next = allDishes[(allDishes.indexOf(quizDish) + 1) % allDishes.length];
-              setQuizDish(next);
-              setShowAnswers(false);
+              setQuizDish(next); setShowAnswers(false);
             }} style={{
-              width: "100%",
-              padding: "14px",
-              borderRadius: "12px",
-              border: "1px solid rgba(255,255,255,0.15)",
-              fontSize: "14px",
-              fontWeight: 600,
-              cursor: "pointer",
-              background: "transparent",
-              color: "#94a3b8",
-            }}>
-              Next Dish →
-            </button>
+              width: "100%", padding: "14px", borderRadius: "12px", border: "1px solid rgba(201,168,76,0.3)",
+              fontSize: "14px", fontWeight: 600, cursor: "pointer", background: "transparent", color: T.gold,
+            }}>Next Dish →</button>
           </div>
         )}
       </div>
